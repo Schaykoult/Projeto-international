@@ -1,10 +1,10 @@
 # Francisco Campos da Costa, PhD
 
-**AI governance and legal assurance · Research and advisory portfolio · Brazil**
+**AI Governance & Regulatory Risk | Legal Assurance | Research and Advisory Portfolio | Brazil**
 
-I am a law professor and researcher working on public procurement, climate resilience and digital rights. I translate legal questions into evidence requests, checks that a team can perform and decisions that a named person can review.
+I help research, policy and legal teams assess regulatory and institutional risks associated with emerging technologies. I translate legal questions into evidence requests, checks that a team can perform and decisions that a named person can review. My work connects AI governance, public procurement, climate resilience, space law and digital rights.
 
-[One-page portfolio in English (PDF)](portfolio-en.pdf) · [GitHub profile](https://github.com/Schaykoult) · [Em português](#em-português)
+[One-page portfolio in English (PDF)](portfolio-en.pdf) · [GitHub profile](https://github.com/Schaykoult) · [LinkedIn](https://www.linkedin.com/in/drfccosta/) · [ORCID](https://orcid.org/0000-0002-2444-7849) · [Em português](#em-português)
 
 ## Selected work
 
@@ -29,6 +29,9 @@ A second run on the same events found ten more floods overall, yet at least one 
 | Public buyer evaluating an AI supplier | [Five-day review scope](https://github.com/Schaykoult/flood-ai-procurement-review-v1-1/blob/main/service-scope.md), one-page decision memo, risk register and supplier questions |
 | Legal or product team assessing an automated decision | Comparative regulatory brief, map of evidence gaps, oversight test and action plan with owners |
 | Research team comparing policy options | Comparative legal analysis, annotated sources and a brief explaining uncertainties and trade-offs |
+| Responsible AI team planning human oversight | Evidence map, synthetic intervention exercise and acceptance criteria |
+| Space-sector team assessing regulatory or sustainability questions | Comparative legal research, a regulatory landscape and evidence gaps |
+| Climate-technology team assessing a proposed solution | Regulatory risk analysis, evidence requirements and decision brief |
 
 I welcome scoped collaborations compatible with my professional commitments. Before starting, I would confirm the jurisdiction, permitted scope, conflicts of interest, confidentiality and who will make the final decision.
 
@@ -51,7 +54,15 @@ I welcome scoped collaborations compatible with my professional commitments. Bef
 | Space law and sustainable space activities | Licensing, orbital sustainability, space debris and regulatory frameworks for emerging space technologies. |
 | Digital rights and international law | Fundamental rights, data protection, platform accountability, technology contracts and comparative legal analysis. |
 
-## Selected publication
+## Selected publications
+
+- [Flood Resilient Smart Cities and Urban Safety in a World Affected by Climate Change](https://doi.org/10.4236/blr.2023.143083), Beijing Law Review (2023).
+- [Legal Strategies to Combat the Disruptive Effects of Technology on Democratic Institutions](https://doi.org/10.55658/gpcdsdemocracyandconstitutionalism18), book chapter (2025).
+- [The Impact of Reglobalization on the Rights and Opportunities of Migrants and Refugees: Challenges and Opportunities](https://doi.org/10.1007/978-3-032-07236-8_20), Springer (2026).
+- [Inteligência artificial generativa na elaboração de decisões judiciais](https://doi.org/10.70773/revistatopicos/795284103), Revista Tópicos (2026).
+- [Doctoral thesis on space debris in low Earth orbit](https://tede.unisantos.br/bitstream/tede/6665/1/Francisco%20Campos%20da%20Costa.pdf), UNISANTOS (2021).
+
+**Digital twins and flood resilience**
 
 Francisco Campos da Costa and Cássius Guimarães Chai, *Gêmeo digital como instrumento para o desenvolvimento de cidades inteligentes sustentáveis brasileiras resilientes a inundações: o papel do Direito Privado e da Gestão Pública dos Riscos Sociais*, in *Inteligência artificial e relações privadas*, vol. 1, Editora Fórum.
 
