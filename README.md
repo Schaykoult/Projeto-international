@@ -8,7 +8,7 @@ I am a Brazilian legal scholar, university professor and legal researcher with d
 
 ## Professional and academic background
 
-- Tenured Adjunct Professor of Law at the State University of Maranhão (UEMA).
+- Faculty member in Law (Professor Adjunto), appointed through a public competitive examination at the State University of Maranhão (UEMA).
 - PhD in International Environmental Law and Master's degree in International Law, Universidade Católica de Santos (UNISANTOS).
 - Postdoctoral research in fundamental rights.
 - Further legal qualifications in digital law, contract law, and maritime and port law.
