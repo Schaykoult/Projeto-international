@@ -1,16 +1,28 @@
 # Francisco Campos da Costa, PhD
 
-**AI Governance & Regulatory Risk | Legal Assurance | Research and Advisory Portfolio | Brazil**
+**AI governance, legal assurance and regulatory research**
 
-I help research, policy and legal teams assess regulatory and institutional risks associated with emerging technologies. I translate legal questions into evidence requests, checks that a team can perform and decisions that a named person can review. My work connects AI governance, public procurement, climate resilience, space law and digital rights.
+I help public buyers, legal teams and researchers decide when they have enough evidence to rely on AI. I build offline tools in Python and JavaScript to examine supplier claims, test human oversight and document who can stop an action.
 
-[One-page portfolio in English (PDF)](portfolio-en.pdf) · [GitHub profile](https://github.com/Schaykoult) · [LinkedIn](https://www.linkedin.com/in/drfccosta/) · [ORCID](https://orcid.org/0000-0002-2444-7849) · [Em português](#em-português)
+**[Read the 16-slide portfolio in English (PDF)](presentations/ai-portfolio-en.pdf)** · [Download the editable PowerPoint](https://github.com/Schaykoult/Projeto-international/raw/refs/heads/main/presentations/ai-portfolio-en.pptx) · [Explore the Agent Gateway demo](agent-gateway-showcase/README.md)
+
+[One-page overview of two earlier cases](portfolio-en.pdf) · [GitHub profile](https://github.com/Schaykoult) · [LinkedIn](https://www.linkedin.com/in/drfccosta/) · [ORCID](https://orcid.org/0000-0002-2444-7849) · [Em português](#em-português)
 
 ## Selected work
 
+The five projects below run separately. The presentation describes a proposed 90-day pilot to connect them around one case. Its financial example uses hypothetical inputs.
+
+### Agent Gateway
+
+**Can an AI agent still act after a reviewer withdraws approval?** In a fictional flood relief operation, the gateway blocked a duplicate invoice and traced a delegated report to its approver and recipient. Version 1.5.0 recorded 36 events and simulated four actions. The exercise demonstrated eight of ten controls. Independent control of signing keys and recovery in a second region still need testing.
+
+[Open the demo guide](agent-gateway-showcase/README.md) · [English brief](agent-gateway-showcase/brief-en.pdf) · [Resumo em português](agent-gateway-showcase/brief-pt.pdf)
+
+To try the bilingual demo, open [index.html](agent-gateway-showcase/index.html) on GitHub, choose **Download raw file** and open the saved file in your browser. Select **Handoff** to trace the approval or **Gaps** to see the two outstanding checks. The demo works offline and cannot execute payments or send reports. The source implementation stays private.
+
 ### Flood AI Procurement Review
 
-**Should a city approve a limited offline pilot?** In a fictional procurement, the supplier reported an 85.7% detection rate. My Python analysis found a 32.5 percentage point gap between two districts. I recommended deferring approval until the supplier could show results from a separate period and demonstrate how operators would recognise a sensor outage.
+**Should a city approve a limited offline pilot?** In the version 1.1 exercise, a fictional supplier reported an 85.7% detection rate. My Python analysis found a 32.5 percentage point gap between two districts. I recommended deferring approval until the supplier could show results from a separate period and demonstrate how operators would recognise a sensor outage.
 
 A second run on the same events found ten more floods overall, yet at least one previously detected event was missed. This is why I asked for an event-by-event comparison before the buyer reconsidered the pilot.
 
@@ -18,9 +30,21 @@ A second run on the same events found ten more floods overall, yet at least one 
 
 ### AI Regulatory Compliance & Assurance Engine
 
-**Can a human reviewer prevent a wrongful rejection?** In a fictional hiring process, a recruiter could inspect a decision but could not reverse it. My offline JavaScript prototype mapped 14 follow-up actions. I recommended keeping automated rejection paused and proposed a test that follows an incorrect score through to a corrected decision.
+**Can a human reviewer prevent a wrongful rejection?** In a fictional hiring process, a recruiter could inspect a decision but could not reverse it. Version 1.2.0 identified 12 actions for legal review and two voluntary safeguards. I recommended keeping automated rejection paused and proposed a test that follows an incorrect score through to a corrected decision.
 
 [Read the hiring brief and proposed intervention test](hiring-review.md) · EU AI Act, GDPR and Brazil’s LGPD
+
+### AI Governance & Legal Assurance Lab
+
+**How do reviewers keep a critical finding visible when other evidence is incomplete?** The private 3.2 prototype separates evidence collection, independent review and adjudication. In a synthetic rehearsal, three of 48 attempts returned no answer, 44 responses awaited review and one required a retest. The exercise tested the review process. It cannot establish model performance.
+
+[See how the lab handles missing evidence](presentations/ai-portfolio-en.pdf#page=6)
+
+### Prompt Injection Review
+
+**Can a note inside a document distort its summary?** Version 0.3.0 compares paired summaries and refers possible conflicts to a reviewer. I tested the 0.3.1 preview with seven public records across six exercise profiles. All 42 combinations fell outside the exercise scope and prompted human review. The records contained no confirmed attacks, so this test cannot establish a real-world detection rate.
+
+[See the document review example](presentations/ai-portfolio-en.pdf#page=7)
 
 ## Remote collaboration
 
@@ -70,12 +94,12 @@ Francisco Campos da Costa and Cássius Guimarães Chai, *Gêmeo digital como ins
 
 ## Scope and disclosure
 
-These independent work samples use fictional data. They do not represent client engagements, production deployments, legal opinions, safety certifications or institutional endorsements. Confidential legal materials, private prototypes and institutional records remain outside this portfolio.
+These independent work samples use fictional cases and selected public excerpts. They do not represent client engagements, production deployments, legal opinions, safety certifications or institutional endorsements. The underlying lab, document review tool and gateway implementation remain private. The public materials contain no client records.
 
 ## Em português
 
 Sou professor adjunto de Direito na UEMA, doutor em Direito Ambiental Internacional e mestre em Direito Internacional, com pesquisa de pós-doutorado em direitos fundamentais. Trabalho com governança de IA, resiliência climática, direitos digitais e Direito Espacial.
 
-Os exemplos mostram como avaliar dois riscos concretos. No [caso de enchentes](https://github.com/Schaykoult/flood-ai-procurement-review-v1-1), a média municipal escondia diferenças entre bairros. No [caso de recrutamento](hiring-review.md), o responsável pela revisão não conseguia reverter uma rejeição automática. Ambos usam dados fictícios.
+A [apresentação em inglês](presentations/ai-portfolio-en.pdf) reúne os cinco projetos e propõe um piloto de 90 dias. No [caso de enchentes](https://github.com/Schaykoult/flood-ai-procurement-review-v1-1), a média municipal escondia diferenças entre bairros. No [caso de recrutamento](hiring-review.md), o responsável pela revisão não conseguia reverter uma rejeição automática. O laboratório preserva achados críticos mesmo quando faltam evidências. O Prompt Injection Review compara resumos de documentos. Na [demonstração do Agent Gateway](agent-gateway-showcase/README.md), você pode conferir quem autorizou uma ação e o que acontece quando uma aprovação é retirada. Os cenários são fictícios e a avaliação documental também inclui trechos públicos.
 
 Tenho interesse em colaborações remotas de pesquisa e consultoria com escopo definido, incluindo análise regulatória comparada, avaliação de fornecedores de IA e elaboração de planos de ação.
